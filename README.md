@@ -2,7 +2,7 @@
 
 SDK for building **proxy source plugins** for `proxxi`.
 
-- **Target framework:** `net10.0`
+- **Target framework:** `net10.0`, `net11.0`
 - **Goal:** a small, stable contract for implementations that return proxies either as a batch or as a stream.
 - **Package:** `Proxxi.Plugin.Sdk`
 
