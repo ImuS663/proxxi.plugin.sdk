@@ -55,7 +55,7 @@ environments.
 When you are ready to release your plugin, you can use the built-in packaging targets:
 
 ```shell
-dotnet public -c Release -t:PackPlugin
+dotnet publish -c Release -t:PackPlugin
 ```
 
 This will create a `.pxp` file in the `bin/Release` folder.
